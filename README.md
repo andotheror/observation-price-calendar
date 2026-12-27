@@ -1,9 +1,9 @@
 # The Minimax Value of a Calendar of Observation Prices
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/the-minimax-value-of-a-calendar-of-observation-prices.html) | [DOI](https://doi.org/10.5281/zenodo.25695556)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/the-minimax-value-of-a-calendar-of-observation-prices.html) | [DOI](https://doi.org/10.5281/zenodo.25699093)
 
-How do time-varying observation costs determine the difficulty of online learning with a fixed spending budget?
+How much does knowing future observation prices help an online learner decide which losses to buy?
 
-The learner knows the price of every observation in advance and can play an arm without buying its loss. We characterize minimax expected regret both when observation prices enter the objective and when total expenditure cannot exceed B. For a candidate regret r, discard each arm’s r most expensive dates and sum the square roots of its remaining prices. The sum of the squared arm totals is compared with r³ for paid feedback or Br² for budgeted feedback, subject to the full-information floor. Independent permutations of each arm’s dates preserve both rates up to constants.
+With K actions and arbitrary losses fixed before play, we characterize minimax expected regret both when purchases count against performance and when spending must stay within a hard budget. For known prices, remove the most expensive dates separately for each action and aggregate the square roots of the remaining charges. The resulting threshold shows that independently rearranging each action’s prices leaves the rate unchanged. If only current and past prices are visible, the optimal worst-case competitive ratio for paid observations grows as log K / log log K for large K.
 
-Keywords: adversarial bandits, paid observations, budgeted learning, time-varying prices, minimax regret
+Keywords: online learning, paid observations, partial feedback, observation budget, minimax regret
